@@ -1,0 +1,8 @@
+{
+  "name": "KAMAD",
+  "description": "Plateforme de cagnotte en ligne solidaire (Crowdfunding) pour l'Afrique. Gestion d'urgences, projets sociaux et événements privés avec paiements mobile money.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
